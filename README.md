@@ -1,37 +1,56 @@
-<!-- Typing SVG -->
+<!-- Header -->
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=25&pause=1000&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+profile+page!;I+am+super+obsessed+with+programming!" />
-</p>
-
-<!-- Stats (reliable shields.io + streak) -->
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=yishuizhe&abbreviated=true&color=yellow" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=24&pause=1000&center=true&vCenter=true&random=false&width=650&lines=Hi%2C+I%27m+yishuizhe;Security+Engineer+%2F+Builder+%2F+Lifelong+Learner" alt="Typing introduction" />
 </p>
 
 <p align="center">
-<img align="center" width="400" src="https://streak-stats.demolab.com?user=yishuizhe&theme=transparent&date_format=%5BY.%5Dn.j&hide_border=true" />
-&nbsp;&nbsp;
-<img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yishuizhe&theme=transparent" />
-</p>
-
-<!-- Skills -->
-<p align="center">
-<img align="center" src="https://skillicons.dev/icons?i=py,c,cpp,cs,java,html,css,js,ts,md,matlab&theme=light" />
-</p>
-
-<!-- Social -->
-<p align="center">
-<a href="https://github.com/yishuizhe"><img src="https://img.shields.io/badge/GitHub-yishuizhe-blue?logo=github" /></a>
-<a href="https://blog.csdn.net/qq_15131581?spm=1000.2115.3001.5343"><img src="https://img.shields.io/badge/CSDN-易水哲-red?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAB+FBMVEUAAABqMy7wroeAUEvuso1vOTNwOzbxt5WKYFyniYm/qKLe3s1sNTBsNjGQVkhvODR6Rj7ip4XutZOCU07wtpXxupnst5eKXFmJXlrwu5qKbWryv6Hzx62gfXuwiYb44tNvODNWNSuKUUbwr4iKUkXwsImCVUZ3Qjt5UkN3QjvwsYtGLSfws454SERyPzp4RD/ws4/ws49xPzvvtI/xtJBPODJ7S0Z7SkXWnIFiTkbVnIGCU0/ps5TxvaDwvqGSaWWSaGiOaGSTb2uPamXzx7HxyrCjhHrwrYVqMi3wrITuq4RrMy63eF9jPS/Cg2fupoLqqIHopoDfn3rXlnXAfmSwcluNWkfioHzmkXrihXXccW2zdFypbFehZlKFWUVzSTlwSTh7QThuNS9VMyjto4HlpH7ionzjh3bXmXXOkG/Mi22tb1l/UUB9TT15TDxtRZcNytZNypRMCVPLiTrnn/cnXnZm3fZmHbhgXTddG7IiGvMgGrPY2S2gGK+e2K1dl7CXV6uel28WlqocFika1WnalWdbFOaYk6dYE6SYUySVkaQVUaIVkSCV0OHVEOJTkF4UD2CRTxmQTJaLCZXKyVNKyVJJR9EIx0+IRrTknLffXLabWzZbGzFi2u5emGucFqicVeXaFCSXUp1STpdOy1hNyxdMilXMCfoEl0hAAAAR3RSTlMA/vqLn+7meVAWDgX59/X13LSGgoF7c2hdVlJQLSklEff18/Ly7+zs5ubi4djX1szHxMG5uLSjnZaJhn1pXldEPT05Ny4nGbaUVn8AAAIPSURBVDjLvdNFlxpBEMDxBgLsknX3jbu7e1I1wzC4OyzusO7u7nFPvmYGwr4HWZJc8vI71at/H/rQTf65g3/pReclTX/qj0rKL175fW4ViBCRd0HQWjC/uFGCWaU3i/f3hyLMIXq873alKJVma3oqL8rvTw7Ns+qeALOCuMIEetTsvPBpbpdUsBSk0SMjdGag2ApJzgEBC4qxJdtQJtJDNtuYAjSCvfpMfKeMUslkOp3MoQTwxNLTup4uuyVuSfcqPoTeUfbIicN2JqoDsEW1p9zh6CowIeDXEXIfaMNasHtr+fb1nWXG7fEmGXvT2e2ZlCq4ZqChmVwC46Ar+DYe2dndjAzHk6nEsGx7d+NTPNDvGvTBVXKGMo3ie3/K8n3jm0WT6PK7NTNbm1/Nya4QjvbBOXIZjOPoVK4vmq1mzdwSUKtzGq2VWYwpnTjug2vkAdADiFa12z45EZZ5AVRfwhOTnxPdVsQBit9MiJivkqJ0Vv0x5vig1FOU3jPtcEz7Z7mlil9LOC33TiOiUwEAL139rEvNDQontzpZ95z8VI2IC8BRar16rSI9LXCrarKnWIhogTwWRGHOo2jgoRnA4Ms0ymgA0CKvgeS4y5sC6DAZ5UB19PbJAaZ4ApKn/gjNnXj1xmR63ct1+lg9+UVbJXDknZ1y4FS2Ffgytcch62hN4f/T3lhzgFPV2E7+qx9xsqq+PsbsOwAAAABJRU5ErkJggg==" /></a>
-<a href="https://space.bilibili.com/423453709"><img src="https://img.shields.io/badge/哔哩哔哩-神奇易水哲-pink?logo=bilibili" /></a>
-<img src="https://img.shields.io/badge/QQ-2422961214-green?logo=tencentqq" />
+  <a href="https://github.com/yishuizhe"><img src="https://img.shields.io/badge/GitHub-yishuizhe-181717?logo=github" alt="GitHub" /></a>
+  <a href="https://anheng.tech/"><img src="https://img.shields.io/badge/Blog-anheng.tech-0A66C2?logo=rss" alt="Blog" /></a>
+  <a href="https://space.bilibili.com/423453709"><img src="https://img.shields.io/badge/Bilibili-神奇易水哲-00A1D6?logo=bilibili" alt="Bilibili" /></a>
+  <img src="https://komarev.com/ghpvc/?username=yishuizhe&abbreviated=true&color=brightgreen" alt="Profile views" />
 </p>
 
 ---
 
-### 👋 Hi there
+### About me
 
-- 🔭 个人 AI 助手 [Jarvis](https://github.com/yishuizhe/jarvis) — 管理所有设备、永久记忆
-- 🌱 博客: [blog.anheng.tech](https://blog.anheng.tech)
-- 📺 B站: [神奇易水哲](https://space.bilibili.com/423453709)
-- 📫 QQ: 2422961214
+我是 yishuizhe，一名网络安全工程师，也喜欢把脑子里的小工具、小产品和 AI 实验做成能运行的东西。
+
+- 关注方向：网络安全、AI 应用、桌面应用、自动化工具、好玩的 Web 项目
+- 当前状态：持续学习，持续造东西，把想法落到代码里
+- 个人博客：[anheng.tech](https://anheng.tech/)
+- 视频频道：[Bilibili / 神奇易水哲](https://space.bilibili.com/423453709)
+
+### Tech stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,java,c,cpp,cs,electron,nodejs,sqlite,md,matlab&theme=light" alt="Tech stack" />
+</p>
+
+### Public projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Dream-Moments-Dify](https://github.com/yishuizhe/Dream-Moments-Dify) | 基于 KouriChat 的 Dify 集成情感陪伴机器人，支持微信与增强 AI 交互 | Python |
+| [bobo-desktop-pet](https://github.com/yishuizhe/bobo-desktop-pet) | 原创跨平台桌面养成宠物，灵感来自 QQ 宠物 | TypeScript / Electron |
+| [bobo-guard](https://github.com/yishuizhe/bobo-guard) | Local-first developer security hygiene tool for leaked secrets and risky repos | TypeScript |
+| [gua-ge-shuang](https://github.com/yishuizhe/gua-ge-shuang) | 多人在线刮刮乐与好运游乐场，含排行榜、小游戏与 SQLite 支持 | HTML / Web |
+| [NebulaDesk](https://github.com/yishuizhe/NebulaDesk) | Prompt-shaped living wallpapers and cinematic focus scenes for desktop | JavaScript |
+| [dow-group-fun](https://github.com/yishuizhe/dow-group-fun) | 群聊娱乐插件，包含水王、梗百科、成就等玩法 | Python |
+
+### GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yishuizhe&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yishuizhe&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yishuizhe&theme=transparent&date_format=%5BY.%5Dn.j&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+<p align="center">
+  <i>Keep learning. Keep building. Keep shipping.</i>
+</p>
