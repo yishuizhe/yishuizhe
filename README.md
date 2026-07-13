@@ -14,10 +14,11 @@
 
 ### About me
 
-我是 yishuizhe，一名网络安全工程师，也喜欢把脑子里的小工具、小产品和 AI 实验做成能运行的东西。
+我是 yishuizhe，一名网络安全工程师和独立开发者，喜欢把安全经验、AI 实验和产品想法做成真正可运行、可下载的工具。
 
 - 关注方向：网络安全、AI 应用、桌面应用、自动化工具、好玩的 Web 项目
-- 当前状态：持续学习，持续造东西，把想法落到代码里
+- 当前重点：本地优先的安全工具、AI 助手、Electron 桌面体验
+- 开发原则：保护隐私、默认安全、文档清晰、持续交付
 - 个人博客：[anheng.tech](https://anheng.tech/)
 - 视频频道：[Bilibili / 神奇易水哲](https://space.bilibili.com/423453709)
 
@@ -27,16 +28,16 @@
   <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,java,c,cpp,cs,electron,nodejs,sqlite,md,matlab&theme=light" alt="Tech stack" />
 </p>
 
-### Public projects
+### Featured projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Dream-Moments-Dify](https://github.com/yishuizhe/Dream-Moments-Dify) | 基于 KouriChat 的 Dify 集成情感陪伴机器人，支持微信与增强 AI 交互 | Python |
-| [bobo-desktop-pet](https://github.com/yishuizhe/bobo-desktop-pet) | 原创跨平台桌面养成宠物，灵感来自 QQ 宠物 | TypeScript / Electron |
-| [bobo-guard](https://github.com/yishuizhe/bobo-guard) | Local-first developer security hygiene tool for leaked secrets and risky repos | TypeScript |
-| [gua-ge-shuang](https://github.com/yishuizhe/gua-ge-shuang) | 多人在线刮刮乐与好运游乐场，含排行榜、小游戏与 SQLite 支持 | HTML / Web |
-| [NebulaDesk](https://github.com/yishuizhe/NebulaDesk) | Prompt-shaped living wallpapers and cinematic focus scenes for desktop | JavaScript |
-| [dow-group-fun](https://github.com/yishuizhe/dow-group-fun) | 群聊娱乐插件，包含水王、梗百科、成就等玩法 | Python |
+| [Dream-Moments-Dify](https://github.com/yishuizhe/Dream-Moments-Dify) | Dify 集成的微信情感陪伴机器人，包含插件系统、隐私保护和完整测试 | Python |
+| [bobo-guard](https://github.com/yishuizhe/bobo-guard) | Local-first developer security workbench for leaked secrets and risky repositories | TypeScript / Electron |
+| [dow-group-fun](https://github.com/yishuizhe/dow-group-fun) | 微信群聊娱乐插件：水王统计、梗百科、成就和可扩展接口 | Python |
+| [bobo-desktop-pet](https://github.com/yishuizhe/bobo-desktop-pet) | 原创、纯本地存档的跨平台桌面养成宠物 | TypeScript / Electron |
+| [NebulaDesk](https://github.com/yishuizhe/NebulaDesk) | Prompt-shaped living wallpapers and cinematic focus scenes | JavaScript / Electron |
+| [Mineradio-mac](https://github.com/yishuizhe/Mineradio-mac) | macOS adaptation of the Mineradio desktop music player | JavaScript / Electron |
 
 ### GitHub stats
 
